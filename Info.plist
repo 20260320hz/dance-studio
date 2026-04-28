@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+    "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>DS-CLR</string>
+    <key>CFBundleDisplayName</key>
+    <string>DS-CLR 舞蹈房助手</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.dsclr.danceroom</string>
+    <key>CFBundleVersion</key>
+    <string>1.0.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleExecutable</key>
+    <string>DS-CLR</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>11.0</string>
+    <!-- Camera permission (required for recording) -->
+    <key>NSCameraUsageDescription</key>
+    <string>DS-CLR 舞蹈房助手需要访问摄像头以录制练习视频。</string>
+    <!-- Microphone permission (required for video recording with audio) -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>DS-CLR 舞蹈房助手需要访问麦克风以录制带有声音的练习视频。</string>
+    <!-- Documents folder (for saving recorded files) -->
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>DS-CLR 舞蹈房助手需要访问文稿文件夹以保存录制的视频。</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSSupportsAutomaticGraphicsSwitching</key>
+    <true/>
+</dict>
+</plist>
